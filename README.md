@@ -1,16 +1,49 @@
-## Hi there 👋
+# Hi, I’m Sushmita 👋  
 
-<!--
-**meet-sush/meet-sush** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 **Software Quality Asurance Engineer | Developer | Tester**  
+I’m passionate about **delivering reliable software** through a mix of **quality assurance, automation, and coding expertise**.  
+With a background in **QA engineering, frontend development, and tech projects**, I bring a unique blend of **developer mindset + QA precision**.  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧑‍💻 About Me  
+
+- 🔍 **Quality Assurance Engineer** with experience in manual, automated, and integration testing.  
+- 💻 **Frontend Developer** skilled in building performant, user-friendly web applications.  
+- 🏥 Specialized in **healthcare and pharmaceutical software QA** (Janssen Medical Cloud, Calysta EMR, etc.).  
+- 🛠️ Comfortable with both **writing code** and **breaking code** to ensure quality.  
+- 🌱 Currently pursuing **M.Sc. in High Integrity Systems** in Frankfurt, Germany.  
+
+---
+
+## ⚡ Tech Stack  
+
+**Languages & Frameworks**  
+- Python | JavaScript | Java | PHP  
+- React.js | Next.js | HTML | CSS | SCSS  
+
+**Testing & QA**  
+- Manual Testing | Regression | Integration | API Testing  
+- Selenium | Postman | Test Automation  
+
+**Tools & Workflows**  
+- CI/CD pipelines | GitHub Actions | Jira | Agile (Scrum, Kanban)  
+- Git, GitHub, Trello, Microsoft Teams  
+
+**Databases**  
+- MySQL  
+
+---
+
+## 📌 Projects  
+
+🔹 **Janssen Medical Cloud** – Medical service platform (QA + Frontend contributions)  
+🔹 **Janssen With Me** – Patient engagement platform (QA testing & compliance support)  
+🔹 **Calysta Pro EMR** – Electronic Medical Records system (QA ownership & release readiness)  
+🔹 **SJ EMR** – Healthcare management system (Frontend + QA collaboration)  
+🔹 **Personal Portfolio** – [meetsush.com](https://meetsush.com) (Built with modern web stack)  
+
+
+
+✨ *Developer by foundation, QA by passion. I code, I test, I deliver quality.*  
+
